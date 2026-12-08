@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write the CAPTCHA one-liner to /output/entry.txt."""
+"""Write the CAPTCHA one-liner to /output/entry.txt.
+
+The joke is the machine's fake politeness: it watched the human miss the bus.
+"""
 
 from pathlib import Path
 
